@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="horoscope.css">
+    <!-- ✔ Le bon lien JS -->
+    <script src="horoscope.js" defer></script>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Prediction Horoscope</h1>
+        
+        <form id="horoscopeForm">
+            <!-- Nom et Prénom -->
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+            
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Entrez votre prénom" required>
+            
+            <!-- Date de naissance -->
+            <label>Date de naissance :</label>
+            <div class="date-group">
+                <input type="text" id="jour" placeholder="Jour" maxlength="2" required>
+                <input type="text" id="mois" placeholder="Mois" maxlength="2" required>
+                <input type="text" id="annee" placeholder="Année" maxlength="4" required>
+            </div>
+            
+            <!-- Genre -->
+            <label for="genre">Genre :</label>
+            <select id="genre" required>
+                <option value="">Sélectionnez votre genre</option>
+                <option value="homme">Homme</option>
+                <option value="femme">Femme</option>
+            </select>
+
+            <button type="submit">Mon Horoscope</button>
+
+            <div class="note">
+                * Tous les champs sont obligatoires
+            </div>
+        </form>
+    </div>
+
+    <!-- Résultat de l'horoscope -->
+    <div id="result"></div>
+    <div class="result-container">
+    <h2 id="nomComplet"></h2>
+    
+    <!--p>Genre : <strong id="genreValue"></strong></p>
+    <p>Signe astrologique :<h3 id="signeNom"></h3></p>
+    <em id="description"></em-->
+    
+</div>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+/* Conteneur principal */
+.form-container {
+    max-width: 420px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+    text-align: center;
+ }
+ /* Titre */
+.form-container h1 {
+    margin-bottom: 20px;
+    color: #6a0dad;
+    font-size: 1.8em;
+}
+
+/* Labels */
+.form-container label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Inputs */
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+/* Focus */
+.form-container input:focus,
+.form-container select:focus {
+    border-color: #6a0dad;
+    box-shadow: 0 0 5px rgba(106, 13, 173, 0.2);
+    outline: none;
+}
+
+/* Group date */
+.date-group {
+    display: flex;
+    gap: 10px;
+}
+
+.date-group input {
+    flex: 1;
+}
+
+/* Bouton */
+.form-container button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #6a0dad;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+}
+
+.form-container button:hover {
+    background: #8f3ecf;
+}
+
+/* Note */
+.form-container .note {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555;
+}
+
+
+
+.result-container h2 {
+    margin-bottom: 10px;
+    color: #6a0dad;
+}
+
+.result-container h3 {
+    margin: 10px 0;
+    font-size: 1.4em;
+    color: #6a0dad;
+}
+
+.result-container em {
+    display: block;
+    margin-top: 10px;
+    color: #555;
+}
+.result-container h2 {
+    color: #6a0dad;
+    margin-bottom: 15px;
+}
+
+.result-container p {
+    margin: 8px 0;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+body {
+    background-color: #6a0dad;
+}
